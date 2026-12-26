@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on cashier app
+Let's Contribute to FORE. find out what can break with sources Before you upgrade a Python library
 
 
 ## 🌐 Socials:
